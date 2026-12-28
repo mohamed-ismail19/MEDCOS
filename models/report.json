@@ -1,0 +1,78 @@
+{
+  "trained_on": "1320 synthetic documents, 6 layouts, 7 document types",
+  "held_out_test": "220 documents in 2 layouts never seen in training",
+  "doc_type_accuracy": {
+    "rules": 0.841,
+    "trained": 1.0
+  },
+  "field_accuracy_mean": {
+    "rules": 0.152,
+    "trained": 0.879,
+    "combined": 0.875
+  },
+  "field_accuracy": {
+    "full_name": {
+      "rules": 0.0,
+      "trained": 0.65,
+      "combined": 0.609
+    },
+    "age": {
+      "rules": 0.342,
+      "trained": 0.755,
+      "combined": 0.75
+    },
+    "gender": {
+      "rules": 0.0,
+      "trained": 0.911,
+      "combined": 0.906
+    },
+    "dob": {
+      "rules": 0.0,
+      "trained": 0.995,
+      "combined": 0.979
+    },
+    "blood_group": {
+      "rules": 0.0,
+      "trained": 0.789,
+      "combined": 0.784
+    },
+    "phone": {
+      "rules": 0.436,
+      "trained": 0.887,
+      "combined": 0.913
+    },
+    "address": {
+      "rules": 0.0,
+      "trained": 1.0,
+      "combined": 1.0
+    },
+    "doctor": {
+      "rules": 0.727,
+      "trained": 1.0,
+      "combined": 0.96
+    },
+    "department": {
+      "rules": 0.0,
+      "trained": 0.964,
+      "combined": 0.944
+    },
+    "doc_date": {
+      "rules": 0.318,
+      "trained": 0.8,
+      "combined": 0.891
+    },
+    "mrn": {
+      "rules": 0.0,
+      "trained": 1.0,
+      "combined": 1.0
+    },
+    "subject": {
+      "rules": 0.0,
+      "trained": 0.798,
+      "combined": 0.762
+    }
+  },
+  "answer_top1": 0.954,
+  "answer_line_recall": 0.858,
+  "seconds": 45
+}

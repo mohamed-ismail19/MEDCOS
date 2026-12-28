@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MEDOCS · Nurse / Staff sign in</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="role-staff" data-portal="staff">
+  <main class="login-wrap">
+    <section class="login-card">
+      <div class="login-head">
+        <div class="brand"><div class="logo">✚</div><div>MEDOCS<small>Smart Healthcare Document Assistant</small></div></div>
+        <h2>📋 Nurse / Staff sign in</h2>
+        <p>Register patients and upload records.</p>
+      </div>
+      <form class="login-body" id="login-form" autocomplete="on">
+        <div id="err" class="err hidden"></div>
+        <div class="field"><label for="username">Username</label><input type="text" id="username" autocomplete="username" required autofocus></div>
+        <div class="field"><label for="password">Password</label><input type="password" id="password" autocomplete="current-password" required></div>
+        <button class="btn" id="go" type="submit">Sign in</button>
+        <div class="demo-hint">Demo account: <b>nurse.priya</b> / <b>Staff@123</b></div>
+        <a class="back-link" href="/">← Choose a different role</a>
+      </form>
+    </section>
+  </main>
+  <script src="/js/common.js"></script>
+  <script src="/js/login.js"></script>
+</body>
+</html>
